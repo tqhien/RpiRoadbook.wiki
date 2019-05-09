@@ -1,0 +1,1 @@
+Le RpiRoadbook est un dérouleur de roadbook électronique, articulé autour d'un nano ordinateur Raspberry Pi Zero. Il est doté d'un tripmaster ajustable
