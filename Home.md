@@ -1,7 +1,7 @@
 Welcome to the RpiRoadbook wiki!
 
 En français
-# Introduction
+# [Présentation en français](https://github.com/tqhien/RpiRoadbook/wiki/Présentation---FR)
 
 # Montage
 ## Les composants
