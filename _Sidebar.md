@@ -1,29 +1,15 @@
 # Introduction
 
-# Montage
-## Les composants
-## Le schéma
-## Mise en oeuvre
+# Instructions en français
+## Montage
+## Installation
+## Paramétrage
+## Mode d'emploi
 
-# Installation
-## Téléchargement 
-## Copie
-## Démarrage
+# English instructions
+## Build
+## Installation
+## Setup
+## Usage
 
-# Paramétrage
-## Connexion
-## Mode
-## Paramètres généraux
-## Personnalisation
-## Mise à jour de firmware
-
-# Mode d'emploi
-## Démarrage
-## Mode Rallye
-### Sélection d'un roadbook
-### Changement de champ
-### Changement d'écran
-### Les widgets
-## Mode Zoom
-## Mode Route
-### Changement d'écran
+# En italiano
