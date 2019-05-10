@@ -1,15 +1,14 @@
-# Introduction
+# [Le projet](FR-00-Intro)
 
 # Instructions en français
-## [Montage](FR-01-Montage)
-## Installation
-## Paramétrage
-## Mode d'emploi
+* [Montage](FR-01-Montage)
+* Installation
+* Paramétrage
+* Mode d'emploi
 
-# English instructions
-## Build
-## Installation
-## Setup
-## Usage
+# [The project in English](ENG-00-Welcome)
+* [Building](ENG-01-building)
+* Setup
+* Configuration
 
-# En italiano
+# [Italiano](ITA-00-Benvenuto)
