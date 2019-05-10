@@ -10,7 +10,7 @@ To build your own RpiRoadbook, you will need:
 
 Or a raspberry PI zero W and the GPIO soldering adapters apart:
 [[/images/raspberry-pi-zero-w.jpg|Raspberry Pi Zero W]]
-[[/images/adapter-gpio-2x20-male-for-pi-zero.jpg|soldering connectors]]
+[/images/adaptateur-gpio-2x20-male-pour-pi-zero.jpg|connecteurs à souder]]
 
 
 2. Adafruit Perma Proto Bonnet to weld and cleanly connect resistors and wires. The advantage is that you can also quickly disassemble the RpiZero without having to unsolder. It's 8 € more for our project, but I find it cleaner.
@@ -62,7 +62,7 @@ But you have to change the 3 middle buttons by 3 momentary buttons you have to p
 
 10. For the wheel sensor, I already had a Trailtech sensor. You can put a passive Koso. It should even work with the Decathlon bike wire counter at € 10, provided you stick a magnet (neodymium for example) and place the sensor (check waterproof)
 [[/images/capteur_trailtech.jpg | Trailtech sensor]]
-[[/images/speed-captor-of-original-koso.jpg|Koso sensor]]
+[[/images/capteur-de-vitesse-d-origine-koso.jpg|Capteur Koso]]
 [[/images/compteur_decathlon.jpg|Decathlon sensor]]
 
 11. A 7 inch HDMI touch screen. I use a very bright New Haven screen (Ref NHD-7.0-HDMI-N-RSXN-CTU)
@@ -71,10 +71,10 @@ I used this one for the prototype (Adafruit backpack 7inch with touchscreen):
 [[/images/adafruit_tft.jpg|Adafruit Screen]]
 
 12. An HDMI 90° cable to straight mini HDMI (C1-A2 model to be checked depending on the screen and the cable supplier), a 90° micro-usb cable and a short OTG micro-usb to connect and power the display:
-[[/images/Mini-HDMI.jpg|Cable HDMI]] [[/images/Mini-HDMI-Micro-HDMI-4Kx2K-60Hz-C-ble-5-10-15-20-30-50-80-100(1).jpg | HDMI Connectors]]
+[[/images/Mini-HDMI.jpg|Cable HDMI]][[/images/Mini-HDMI-Micro-HDMI-4Kx2K-60Hz-C-ble-5-10-15-20-30-50-80-100 (1).jpg|Connecteurs HDMI]]
 
 13. A DC Jack power connector for the New Haven display, or USB cords for the Adafruit
-[[/images/2-pi-ces-DC-pointe-producer-power-connector-Jack-5-5x2-1mm-m-le-c.jpg|DC Jack 5.5x2.1]]
+[[/images/2-pi-ces-DC-pointe-prise-d-alimentation-connecteur-Jack-5-5x2-1mm-m-le-c.jpg|DC Jack 5.5x2.1]]
 [[/images/micro-usb_coude.jpg|Micro usb bent]]
 [[/images/microusb-otg.jpg|Micro USB OTG]]
 
