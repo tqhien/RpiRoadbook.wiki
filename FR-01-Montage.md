@@ -27,6 +27,7 @@ Il y a déjà des pistes double face sur le protobonnet. Les accès aux GPIO son
 [[/images/adaptateur-gpio-1x20-male.jpg]]
  
 6.	Un convertisseur abaisseur de tension 12V-5V 3A : Rouge = entrée 12V, jaune = sortie 5V, Noir = masse.
+
 [[/images/DC-DC_converter.jpg|DC-DC Converter]]
 
 7.	Du fil, type 24AWG pour réaliser les ponts et la sortie des fils vers les connecteurs
@@ -36,7 +37,8 @@ Il y a déjà des pistes double face sur le protobonnet. Les accès aux GPIO son
 [[/images/JST_JWPF_2p.jpg|JSP 2 pôles]][[/images/JST_JWPF_4p.jpg|JSP 4 pôles]]
 
 Ainsi que des superseal 2 et 3 pôles pour l’alimentation et la télécommande de Roadbook :
-[[/images/superseal_2p.jpg| Superseal 2 pôles]][[/images/superseal_2p_M.jpg| Superseal 2 pôles]][[/images/superseal_3p.jpg| Superseal 3 pôles]][[/images/superseal_3p_M.jpg| Superseal 3 pôles]]
+[[/images/superseal_2p.jpg| Superseal 2 pôles]][[/images/superseal_2p_M.jpg| Superseal 2 pôles]]
+[[/images/superseal_3p.jpg| Superseal 3 pôles]][[/images/superseal_3p_M.jpg| Superseal 3 pôles]]
 
 Sinon, il y a aussi ces connecteurs pour rubans à led, de 2 à 5 pôles, étanches et pas chers :
 [[/images/DC_Led_5pins.jpg|DC Led 5 pins]]
@@ -44,14 +46,19 @@ Sinon, il y a aussi ces connecteurs pour rubans à led, de 2 à 5 pôles, étanc
 
 9.	Pour la télécommande de roadbook, j’ai pris cet interrupteur (momentané)/OFF/(Momentané) : APEM 637H
 [[/images/APEM_637H.jpg|APEM 637H]]
+
 que j’associe à la télécommande Trailtech :
 [[/images/trailtech_remote.jpg|Trailtech Remote]]
+
 Sinon, vous avez la télécommande chinoise :
 [[/images/five_button_remote.jpg| Télécommande chinoise]]
+
 Mais il faut changer les 3 boutons du milieu par 3 boutons momentanés à acheter en plus.
 
 10.	Pour le capteur de roue, j’avais déjà un capteur Trailtech. Vous pouvez mettre un Koso passif. Ça devrait même fonctionner avec le compteur vélo Décathlon à fil à 10€, sous réserve de coller un aimant (néodyme par exemple) et de bien placer le capteur. Par contre, il faudra vérifier l'étanchéité.
-[[/images/capteur_trailtech.jpg| Capteur Trailtech]][[/images/capteur-de-vitesse-d-origine-koso.jpg|Capteur Koso]][[/images/compteur_décathlon.jpg|Capteur Décathlon]]
+[[/images/capteur_trailtech.jpg| Capteur Trailtech]]
+[[/images/capteur-de-vitesse-d-origine-koso.jpg|Capteur Koso]]
+[[/images/compteur_décathlon.jpg|Capteur Décathlon]]
  
 11.	Un écran HDMI 7 pouces tactile. J'utilise un écran très lumineux de New Haven (Réf NHD-7.0-HDMI-N-RSXN-CTU)
 [[/images/nhd_7_0_hdmi_n_rsxv_ctu_SPL|New Haven]]
@@ -62,7 +69,9 @@ J’ai utilisé celui-ci pour le prototype (Adafruit backpack 7inch with touchsc
 [[/images/Mini-HDMI.jpg|Cable HDMI]][[/images/Mini-HDMI-Micro-HDMI-4Kx2K-60Hz-C-ble-5-10-15-20-30-50-80-100 (1).jpg|Connecteurs HDMI]]
 
 13. Un connecteur d'alimentation DC Jack pour l'écran New Haven, ou des cordons USB pour l'Adafruit
-[[/images/2-pi-ces-DC-pointe-prise-d-alimentation-connecteur-Jack-5-5x2-1mm-m-le-c.jpg|DC Jack 5.5x2.1]][[/images/micro-usb_coudé.jpg|Micro usb coudé]][[/images/microusb-otg.jpg|Micro USB OTG]]
+[[/images/2-pi-ces-DC-pointe-prise-d-alimentation-connecteur-Jack-5-5x2-1mm-m-le-c.jpg|DC Jack 5.5x2.1]]
+[[/images/micro-usb_coudé.jpg|Micro usb coudé]]
+[[/images/microusb-otg.jpg|Micro USB OTG]]
 
 14.	Un fer à souder, de l’étain, du temps et de la patience.
 
