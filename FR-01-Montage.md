@@ -38,7 +38,7 @@ Il y a déjà des pistes double face sur le protobonnet. Les accès aux GPIO son
 
 Ainsi que des superseal 2 et 3 pôles pour l’alimentation et la télécommande de Roadbook :
 [[/images/superseal_2p.jpg| Superseal 2 pôles]][[/images/superseal_2p_M.jpg| Superseal 2 pôles]]
-[[/images/superseal_3p.jpg| Superseal 3 pôles]][[/images/superseal_3p_M.jpg| Superseal 3 pôles]]
+[[/images/superseal_3p.jpg| Superseal 3 pôles]][[/images/superseal_3p_m.jpg| Superseal 3 pôles]]
 
 Sinon, il y a aussi ces connecteurs pour rubans à led, de 2 à 5 pôles, étanches et pas chers :
 [[/images/DC_Led_5pins.jpg|DC Led 5 pins]]
@@ -58,10 +58,10 @@ Mais il faut changer les 3 boutons du milieu par 3 boutons momentanés à achete
 10.	Pour le capteur de roue, j’avais déjà un capteur Trailtech. Vous pouvez mettre un Koso passif. Ça devrait même fonctionner avec le compteur vélo Décathlon à fil à 10€, sous réserve de coller un aimant (néodyme par exemple) et de bien placer le capteur. Par contre, il faudra vérifier l'étanchéité.
 [[/images/capteur_trailtech.jpg| Capteur Trailtech]]
 [[/images/capteur-de-vitesse-d-origine-koso.jpg|Capteur Koso]]
-[[/images/compteur_décathlon.jpg|Capteur Décathlon]]
+[[/images/compteur_decathlon.jpg|Capteur Décathlon]]
  
 11.	Un écran HDMI 7 pouces tactile. J'utilise un écran très lumineux de New Haven (Réf NHD-7.0-HDMI-N-RSXN-CTU)
-[[/images/nhd_7_0_hdmi_n_rsxv_ctu_SPL|New Haven]]
+[[/images/nhd_7_0_hdmi_n_rsxv_ctu_SPL.jpg|New Haven]]
 J’ai utilisé celui-ci pour le prototype (Adafruit backpack 7inch with touchscreen) :
 [[/images/adafruit_tft.jpg|Ecran Adafruit]]
 
@@ -70,7 +70,7 @@ J’ai utilisé celui-ci pour le prototype (Adafruit backpack 7inch with touchsc
 
 13. Un connecteur d'alimentation DC Jack pour l'écran New Haven, ou des cordons USB pour l'Adafruit
 [[/images/2-pi-ces-DC-pointe-prise-d-alimentation-connecteur-Jack-5-5x2-1mm-m-le-c.jpg|DC Jack 5.5x2.1]]
-[[/images/micro-usb_coudé.jpg|Micro usb coudé]]
+[[/images/micro-usb_coude.jpg|Micro usb coudé]]
 [[/images/microusb-otg.jpg|Micro USB OTG]]
 
 14.	Un fer à souder, de l’étain, du temps et de la patience.
@@ -124,9 +124,9 @@ Le sandwich, pour valider le positionnement de l’horloge RTC et pour apprécie
 [[/images/Montage_final.jpg| Sandwich]]
  
 Le montage intégré dans le boitier: on voit l’horloge RTC qui « dépasse » du sandwich, les fils rouge et bleu vont à l’écran pour le réglage de luminosité. L’alimentation « arrive » à gauche, les boutons et capteur « arrivent » par la droite. J’ai aussi rajouté un interrupteur général avant le convertisseur. Le fusible est sur le faisceau, sous la selle.
-[[/images/Montage_intégré-Zoom.jpg| Montage dans la boite]]
+[[/images/Montage_integre-Zoom.jpg| Montage dans la boite]]
 
  
 Le RpiRoadbook prototype complet avec l’écran, intégrée dans une lunchbox trouvée à Auchan (6€) :
-[[/images/Montage_intégré.jpg|Intégration]]
+[[/images/Montage_integre.jpg|Intégration]]
 [[/images/RpiRoadbook_complet_proto.jpg|Prototype complet]]
