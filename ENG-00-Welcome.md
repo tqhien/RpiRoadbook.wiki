@@ -1,4 +1,4 @@
-# The stages of the project
+# The project
 
 For motorcycle rallies of the French Road Rally Championship (CFRR), or for my own rides, I used until now a paper-based roadbook reader. An electric version with a remote control let me go forward or backward the lines of the roadbook to navigate.
 
