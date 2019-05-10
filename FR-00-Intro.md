@@ -1,4 +1,4 @@
-#Les étapes du projet
+# Les étapes du projet
 
 Pour les rallyes moto du Championnat de France de Rallye Routier, ou pour mes propres balades, j'utilisais jusqu'à présent un dérouleur "papier". La version électrique permettait avec une télécommande, de faire avance ou reculer les cases du roadbook pour suivre sa navigation.
 
