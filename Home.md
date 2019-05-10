@@ -1,10 +1,10 @@
 Bienvenue sur la documentation du RpiRoadbook !
 
-This page is available in [ENG](https://github.com/tqhien/RpiRoadbook/wiki/ENG/ENG-Welcome.md), [ITA](https://github.com/tqhien/RpiRoadbook/wiki/ITA/Benvenuto.md)
+This page is available in [ENG](https://github.com/tqhien/RpiRoadbook/wiki/ENG-00-Welcome), [ITA](https://github.com/tqhien/RpiRoadbook/wiki/ITA-00-Benvenuto)
 
 
 En français
-# [Présentation en français](https://github.com/tqhien/RpiRoadbook/wiki/FR-Intro)
+# [Présentation en français](https://github.com/tqhien/RpiRoadbook/wiki/FR-00-Intro)
 
 # Montage
 ## Les composants
@@ -12,7 +12,7 @@ En français
 ## Mise en oeuvre
 
 # Installation
-## Téléchargement 
+## Téléchargement
 ## Copie
 ## Démarrage
 
