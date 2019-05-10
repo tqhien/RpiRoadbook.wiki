@@ -1,6 +1,6 @@
 Bienvenue sur la documentation du RpiRoadbook !
 
-This page is available in [ENG](/ENG/ENG-00-Welcome), [ITA](https://github.com/tqhien/RpiRoadbook/wiki/ITA-00-Benvenuto)
+This page is available in [ENG](ENG-00-Welcome), [ITA](ITA-00-Benvenuto)
 
 
 En français
