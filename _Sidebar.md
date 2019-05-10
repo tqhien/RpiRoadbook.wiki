@@ -1,7 +1,7 @@
 # Introduction
 
 # Instructions en français
-## [Montage](FR-00-Montage)
+## [Montage](FR-01-Montage)
 ## Installation
 ## Paramétrage
 ## Mode d'emploi
