@@ -4,7 +4,7 @@ This page is available in [ENG](https://github.com/tqhien/RpiRoadbook/wiki/ENG/E
 
 
 En français
-# [Présentation en français](https://github.com/tqhien/RpiRoadbook/wiki/Présentation---FR)
+# [Présentation en français](https://github.com/tqhien/RpiRoadbook/wiki/FR-Intro.md)
 
 # Montage
 ## Les composants
