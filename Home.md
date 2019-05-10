@@ -1,35 +1,35 @@
 Bienvenue sur la documentation du RpiRoadbook !
 
-This page is available in [ENG](ENG-00-Welcome), [ITA](ITA-00-Benvenuto)
+This page is available in [ENG](ENG-Home), [ITA](ITA-Home)
 
 
-En français
-# [Présentation en français](FR-00-Intro)
+# [Présentation du projet](FR-00-Intro)
 
-# Montage
-## Les composants
-## Le schéma
-## Mise en oeuvre
+# Sommaire
+1. [Montage](FR-01-Montage)
+  - Les composants
+  - Le montage
+  - Le résultat
 
-# Installation
-## Téléchargement
-## Copie
-## Démarrage
+2. [Installation](FR-02-Installation)
+  - Téléchargement
+  - Copie
+  - Démarrage
 
-# Paramétrage
-## Connexion
-## Mode
-## Paramètres généraux
-## Personnalisation
-## Mise à jour de firmware
+3. [Paramétrage](FR-03-Parametrage)
+  - Connexion
+  - Mode
+  - Paramètres généraux
+  - Personnalisation
+  - Mise à jour de firmware
 
-# Mode d'emploi
-## Démarrage
-## Mode Rallye
-### Sélection d'un roadbook
-### Changement de champ
-### Changement d'écran
-### Les widgets
-## Mode Zoom
-## Mode Route
-### Changement d'écran
+4. [Mode d'emploi](FR-04-Mode-Emploi)
+  - Démarrage
+  - Mode Rallye
+    - Sélection d'un roadbook
+    - Changement de champ
+    - Changement d'écran
+    - Les widgets
+  - Mode Zoom
+  - Mode Route
+  - Changement d'écran

@@ -1,7 +1,7 @@
 # Montage du RpiRoadbook
 
 
-## Les pièces
+## Les composants
 
 Pour faire votre propre RpiRoadbook, vous aurez besoin :
 
