@@ -25,5 +25,5 @@ Au bout de quelques minutes, votre carte SD est prête. Retirez-là de votre ord
 ## Démarrage
 
 Lorsque vous connecterez le RpiRoadbook, vous devriez obtenir un écran de bienvenue semblable à celui-ci :
-![splaschscreen](images/splashcreen_l.png)
+![splashscreen](images/splashscreen_l.png)
  pendant quelques secondes, puis le menu des roadbooks dispnibles sur le RpiRoadbook.
