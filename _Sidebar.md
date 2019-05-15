@@ -2,7 +2,7 @@
 
 # Instructions en français
 * [Montage](FR-01-Montage)
-* Installation
+* [Installation](FR-02-Installation)
 * Paramétrage
 * Mode d'emploi
 
