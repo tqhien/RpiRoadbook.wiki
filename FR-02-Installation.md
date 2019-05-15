@@ -14,9 +14,12 @@ Une fois installé, lancez Etcher. Une fenêtre comme ci-dessous apparaît
 
 ![etcher](images/etcher.jpg)
 
-Sélectionnez "Select image' et chercher le fichier précédemment téléchargé.
-Sélectionnez l'emplacement de votre carte mémoire.
-Puis flashez !
+Cliquez sur le bouton "Select image" et chercher le fichier zip précédemment téléchargé.
+
+Sélectionnez l'emplacement de votre carte mémoire par le bouton "select drive"
+
+Puis "Flash" pour commencer la copie !
+
 Au bout de quelques minutes, votre carte SD est prête. Retirez-là de votre ordinateur et insérez-la dans le RaspberryPi Zero du RpiRoadbook.
 
 ## Démarrage
