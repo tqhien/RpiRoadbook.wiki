@@ -8,6 +8,10 @@ Au 15/05/2019, la dernière version est la v2.1 téléchargeable [ici](https://d
 
 ## Copie
 
-Installez le programme Etcher
+Installez le programme Etcher que vous trouverez sur le site de balena.io : [https://www.balena.io/etcher/](https://www.balena.io/etcher/). C'est un programme gratuit, open source, pour flasher des images disques sur des cartes mémoire de type SD. Il est disponible pour Windows, Mac et Linux.
+
+Une fois installé, lancez Etcher. Une fenêtre comme ci-dessous apparaît
+
+Sélectionnez 
 
 ## Démarrage
