@@ -1,4 +1,4 @@
-# L'Installation
+# Installation
 
 Une fois le RpiRoadbook monté, il faut préparer la carte SD qui recevra le système d'exploitation (un linux customisé avec Buildroot) et le programme en python pour visualiser les roadbooks.
 
