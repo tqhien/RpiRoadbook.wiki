@@ -12,6 +12,15 @@ Installez le programme Etcher que vous trouverez sur le site de balena.io : [htt
 
 Une fois installé, lancez Etcher. Une fenêtre comme ci-dessous apparaît
 
-Sélectionnez 
+![etcher](images/etcher.jpg)
+
+Sélectionnez "Select image' et chercher le fichier précédemment téléchargé.
+Sélectionnez l'emplacement de votre carte mémoire.
+Puis flashez !
+Au bout de quelques minutes, votre carte SD est prête. Retirez-là de votre ordinateur et insérez-la dans le RaspberryPi Zero du RpiRoadbook.
 
 ## Démarrage
+
+Lorsque vous connecterez le RpiRoadbook, vous devriez obtenir un écran de bienvenue semblable à celui-ci :
+![splaschscreen](images/splashcreen_l.png)
+ pendant quelques secondes, puis le menu des roadbooks dispnibles sur le RpiRoadbook.
