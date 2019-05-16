@@ -58,7 +58,7 @@ Vous pouvez personnaliser les 4 écrans avant de valider pour sauvegarder. Ils s
 
 La date et l'heure courante du RpiRoadbook sont ajustables à partir de la page de réglage. Sélectionnez la date dans le calendrier qui apparaît une fois entré dans le champs Date.
 
-![Date et Heure](FR-date.jpg)
+![Date et Heure](images/FR-date.jpg)
 
 Réglez l'heure à votre convenance. Puis validez pour la prise en compte.
 
