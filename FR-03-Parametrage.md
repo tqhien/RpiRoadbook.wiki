@@ -54,9 +54,13 @@ Puis choisissez les widgets à afficher.
 
 Vous pouvez personnaliser les 4 écrans avant de valider pour sauvegarder. Ils seront disponibles une fois le RpiRoadbook redémarré.
 
-##Réglage de l'heure
+## Réglage de l'heure
 
-La date et l'heure courante du RpiRoadbook sont ajustables à partir de la page de réglage. Sélectionnez la date dans le calendrier qui apparaît une fois entré dans le champs Date. Réglez l'heure à votre convenance. Puis validez pour la prise en compte.
+La date et l'heure courante du RpiRoadbook sont ajustables à partir de la page de réglage. Sélectionnez la date dans le calendrier qui apparaît une fois entré dans le champs Date.
+
+![Date et Heure](FR-date.jpg)
+
+Réglez l'heure à votre convenance. Puis validez pour la prise en compte.
 
 Attention, compte tenu du délai de traitement de la commande par le RpiZero, il faut environ 5 secondes pour que l'heure soit effectivement mise à jour. Anticipez alors ce décalage lors de la validation pour ne pas avoir d'écart entre l'heure officielle et celle de votre RpiRoadbook.
 
