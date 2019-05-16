@@ -84,13 +84,13 @@ Click on the firmware update link. Once the warning acknowledged, you will get a
 Once uploaded powercycle the RpiRoadbook.
 On starting up, the RpiRoadbook will detect the new firmware and will show this splashscreen :
 
-![Firmware detected](images/EN-firmware-update.jpg)
+![Firmware detected](images/FR-firmware-update.jpg)
 
 Please don't power off while it is updating ! You may brick your RpiRoadbook, resulting in extracting the SD card for reflashing.
 
 Once done, the screen shows this message :
 
-![Firmware update done](images/EN-firmware-done.jpg)
+![Firmware update done](images/FR-firmware-done.jpg)
 
 Powercycle again. Newest firmware is on !
 
