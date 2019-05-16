@@ -13,3 +13,7 @@
 * [User Manual](ENG-04-user-manual)
 
 # [Italiano](ITA-00-Benvenuto)
+* [1](ITA-01)
+* [2](ITA-02)
+* [3](ITA-03)
+* [4](ITA-04)
