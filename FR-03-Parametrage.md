@@ -10,15 +10,15 @@ Vous trouverez de haut en bas :
 1. Bascule rapide entre modes : Rallye, Zoom et Route
 2. La liste des roadbooks présents sur le RpiRoadbook
 3. Le menu de gestion des roadbooks : ajout, suppression
-4. une barre de navigation avec un lien vers la personnalisation des écrans 
+4. une barre de navigation avec un lien vers la personnalisation des écrans
 5. et l'accès au menu de configuration
 
 ## Paramètres généraux
 
 En cliquant sur Configuration depuis l'écran d'accueil, vous obtenez la page suivante:
-![Configuration](images/FR-configuration.jpg)
+![Configuration](images/FR-setup.jpg)
 
-Vous pouvez y configurer le développé de la roue (en millimètre), le nombre d'aimants disposés sur la roue, l'orientation de l'affichage (paysage ou portrait), la langue utilisée et la disposition des boutons (fonctionnalité à venir). 
+Vous pouvez y configurer le développé de la roue (en millimètre), le nombre d'aimants disposés sur la roue, l'orientation de l'affichage (paysage ou portrait), le sens de lecture (de bas en haut ou sens naturel), la langue utilisée et la disposition des boutons (fonctionnalité à venir).
 
 Par défaut, j'ai numéroté les boutons dans l'ordre de la télécommande. Ce qui fait que le premier prototype était (gauche,droite,ok,haut,bas) et le suivant, avec 2 parties séparées trip/roadbook (gauche,ok,droite,haut,bas). Il est à présent possible de sélectionner la configuration, d'une part pour la partie trip et d'autre part, pour la partie roadbook.
 
@@ -28,7 +28,7 @@ D'autres réglages sont disponibles à partir de la barre de navigation, en bas 
 
 ## Personnalisation des écrans
 
-Cette page est accessible depuis l'écran d'accueil ou depuis la page de configuration. Il permet de personnaliser 4 écrans en mode Rallye, en choisissant la disposition et les champs à afficher (que j'appelle widget). En mode paysage, vous avez la possibilité de choisir d'afficher de 3 à 6 widgets. En mode portrait, vous avez de 1 à 4 widgets, selon le nombre de cases affichées (3 ou 4). 
+Cette page est accessible depuis l'écran d'accueil ou depuis la page de configuration. Il permet de personnaliser 4 écrans en mode Rallye, en choisissant la disposition et les champs à afficher (que j'appelle widget). En mode paysage, vous avez la possibilité de choisir d'afficher de 3 à 6 widgets. En mode portrait, vous avez de 1 à 4 widgets, selon le nombre de cases affichées (3 ou 4).
 
 ![Personnalisation des écrans](images/FR-screens.jpg)
 
@@ -73,7 +73,7 @@ Redémarrez le RpiRoadbook pour que les modifications soient effectives.
 
 Le RpiRoadbook possède une fonction de mise à jour du firmware. Attention, la fourniture d'un fichier non adapté peut rendre votre RpiRoadbook inutilisable. Il faudra dans ce cas flasher de nouveau la carte mémoire avec l'image disque originale. Vous perdrez alors toutes les données.
 
-Cliquez sur MAJ Firmware. Une page vous demande de choisir le fichier à fournir :
+Cliquez sur MAJ Firmware. Une fois le message d'avertissement accepté, une page vous demande de choisir le fichier à fournir :
 ![MAJ Firmware](images/FR-firmware-upload.jpg)
 
 Une fois le fichier téléchargé, redémarrez le RpiRoadbook.
