@@ -8,6 +8,7 @@
 
 # [The project in English](ENG-00-Welcome)
 * [Building](ENG-01-building)
+* [Installation](ENG-02-installation)
 * Setup
 * Configuration
 
