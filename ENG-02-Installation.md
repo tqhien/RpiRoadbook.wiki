@@ -24,7 +24,7 @@ After a few minutes, your SD card is ready. Remove it from your computer and ins
 
 ## Turning it on
 
-When turned it on, you should see a splashscreen like this one for a few seconds:
+When turned on, there should be a splashscreen like this one for a few seconds:
 ![splashscreen](images/splashscreen_l.png)
 
 Then a menu with a list of roadbooks to choose.
