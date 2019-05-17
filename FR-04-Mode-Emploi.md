@@ -42,6 +42,8 @@ Pour le texte, double cliquez pour modifier le message. Le cadre est ajustable p
 
 Par contre, pour l'instant, il n'est pas possible d'effacer une annotation : il est nécessaire de tout effacer par le bouton "RAZ Annot." et de recommencer.
 
+Il est possible de rajouter une case blanche (après la case en cours) s'il est nécessaire de rajouter une instruction au dernier moment (bouton "Insérer") ou de supprimer la case en cours, lorsqu'il y a par exemple une succession de TD/RSRP (Tout Droit/Rester Sur Route Principale) (bouton "Supprimer")
+
 ## Suppression de Roadbook
 
 Depuis la page d'accueil de la connexion wifi, cochez les cases situées face aux roadbooks que vous souhaitez enlever. Cliquez sur "Supprimer". Les roadbooks ET les annotations sont supprimés.
