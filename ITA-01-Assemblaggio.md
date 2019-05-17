@@ -15,7 +15,7 @@ Oppure un  raspberry PI zero W con la piedinatura GPIO adapter 2x20 pins da sald
 2.	Una scheda Adafruit Perma Proto Bonnet, dove saldare le resistenze ed i cavi. Il vantaggio della scheda è che permette una rapida separazione dal modulo Raspeberry senza dover dissaldare. Una piccola spesa che ne vale la pena
 [[/images/Protobonnet01.jpg|protobonnet]][[/images/Protobonnet02.jpg|protobonnet]][[/images/Protobonnet03.jpg|protobonnet]]
 
-Sulla scheda Proto Bonnet si notano tracce a doppio_lato, questo facilita l'accesso al GPIO. Osservando la prima foto dall'alto si vedono due file parallele da 20 pin cadauna, piu' sotto i pin speciali (partendo da sx verso dx abbiamo SDA, SCL, TXD, RXD, GPIO4, GPIO17, GPIO18 etc). Piu' sotto in posizione centrale ci sono 3 righe da 19 pin interconnessi dove collegare le resistenze, i pulsanti etc.
+Sulla scheda Proto Bonnet si notano tracce a doppio_lato, questo facilita l'accesso al GPIO. Osservando la prima foto dall'alto si vedono due file parallele da 20 pin cadauna, piu' sotto i pin speciali (partendo da sx verso dx abbiamo SDA, SCL, TXD, RXD, GPIO4, GPIO17, GPIO18 etc). Piu' sotto in posizione centrale ci sono 3 righe da 19 pin interconnessi dove collegare le resistenze, i pulsanti etc. SEGUE......
 
 
 
