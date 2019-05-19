@@ -70,17 +70,21 @@ N.B: in questo genere di comandi remoti non tutti i pulsanti sono MOMENTARY , al
 
 
 
-10.
+10. Sensore ruota (tripmeter), è possibile usare numerosi diversi sensori: Trailtech, Koso, addirittura il sensore a filo per biciclette della Decathlon, importante è che ovviamente siano certificati waterproof. Bisogna posizionare un magnete al neodimio ed il sensore rispettando le distanze necessarie a captare il segnale
 [[/images/capteur_trailtech.jpg| Capteur Trailtech]]
 [[/images/capteur-de-vitesse-d-origine-koso.jpg|Capteur Koso]]
 [[/images/compteur_decathlon.jpg|Capteur Décathlon]]
  
-11.	New Haven (Réf NHD-7.0-HDMI-N-RSXN-CTU)
+11. Schermo: dimensioni 7" modello New Haven (Réf NHD-7.0-HDMI-N-RSXN-CTU), collegamento sulla porta HDMI con funzionalità touch (che forse nella versione finale non sarà necessaria)
 [[/images/nhd_7_0_hdmi_n_rsxv_ctu_SPL.jpg|New Haven]]
+
+Per il prototipo è stato usato un monitor Adafruit backpack 7inch touchscreen
 
 [[/images/adafruit_tft.jpg|Ecran Adafruit]]
 
-12.
+12.Cavo per collegamento video HDMI: cavo inclinato a 90° HDMI ad una estremità e dritto mini_HDMI sull'altra estremità (C1-A2)
+
+Cavo per ******* il monitor: cavo micro USB + cavo (corto) OTG micro USB
 [[/images/Mini-HDMI.jpg|Cable HDMI]][[/images/Mini-HDMI-Micro-HDMI-4Kx2K-60Hz-C-ble-5-10-15-20-30-50-80-100 (1).jpg|Connecteurs HDMI]]
 
 13.
@@ -88,7 +92,7 @@ N.B: in questo genere di comandi remoti non tutti i pulsanti sono MOMENTARY , al
 [[/images/micro-usb_coude.jpg|Micro usb coudé]]
 [[/images/microusb-otg.jpg|Micro USB OTG]]
 
-14.
+14. Strumenti necessari alla saldatura e stagno e pazienza
 
  
 ##
