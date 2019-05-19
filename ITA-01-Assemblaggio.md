@@ -92,14 +92,17 @@ Cavo per ******* il monitor: cavo micro USB + cavo (corto) OTG micro USB
 [[/images/micro-usb_coude.jpg|Micro usb coudé]]
 [[/images/microusb-otg.jpg|Micro USB OTG]]
 
-14. Strumenti necessari alla saldatura e stagno e pazienza
+14. Strumenti necessari alla saldatura, stagno e pazienza
 
- 
+SALDATURA 
 ##
+Se hai acquistato un Pzero senza connettore GPIO, per prima cosa devi saldare il connettore.
+Poi si passa alla saldature sulla Protobonnet: non saldare, come ho fatto io la prima volta, il connettore femmina della Protobonnet, ma prima assembla gli altri componenti e per ultimo la connessione tra Protobonnet e Raspberry
+Poi si passa al collegamento del sensore ruota: N.B : qualunque ingresso GPIO del Raspberry Pi va collegato in modalità PULL UP
 
 [[/images/pullup.png|Montage pull-up]]
  
-
+Quindi la resistenza va posizionata tra il cavo sensore ruota e la porta GPIO 17
 [[/images/01-Capteur_roue.png| Montage Capteur de roue]]
 
 [[/images/02-Bouton.png| 1er bouton]]
