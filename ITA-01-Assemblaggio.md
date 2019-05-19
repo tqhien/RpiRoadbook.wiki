@@ -15,44 +15,51 @@ Oppure un  raspberry PI zero W con la piedinatura GPIO adapter 2x20 pins da sald
 2.	Una scheda Adafruit Perma Proto Bonnet, dove saldare le resistenze ed i cavi. Il vantaggio della scheda è che permette una rapida separazione dal modulo Raspeberry senza dover dissaldare. Una piccola spesa che ne vale la pena
 [[/images/Protobonnet01.jpg|protobonnet]][[/images/Protobonnet02.jpg|protobonnet]][[/images/Protobonnet03.jpg|protobonnet]]
 
-Sulla scheda Proto Bonnet si notano tracce a doppio_lato, questo facilita l'accesso al GPIO. Osservando la prima foto dall'alto si vedono due file parallele da 20 pin cadauna, piu' sotto i pin speciali (partendo da sx verso dx abbiamo SDA, SCL, TXD, RXD, GPIO4, GPIO17, GPIO18 etc). Piu' sotto in posizione centrale ci sono 3 righe da 19 pin interconnessi dove collegare le resistenze, i pulsanti etc. SEGUE......
+Sulla scheda Proto Bonnet si notano tracce a doppio_lato, questo facilita l'accesso al GPIO. Osservando la prima foto dall'alto si vedono due file parallele da 20 pin cadauna, piu' sotto i pin speciali (partendo da sx verso dx abbiamo SDA, SCL, TXD, RXD, GPIO4, GPIO17, GPIO18 etc). Piu' sotto in posizione centrale ci sono 3 righe da 19 pin interconnessi dove collegare le resistenze, i pulsanti etc. 
+Sotto troviamo la riga dei 
+* PIN +5V: contando da sx, i pin che vanno dal IV al XI (totale 8 PIN) sono 5V,
+* PIN +3V: contando dalla posizione XII alla posizione XXIV (totale 13PIN) abbiamo i PIN +3V
+Sotto abbiamo la riga dei GROUND PIN, totale 21 PIN
+Le righe sottostanti dei PIN non sono necessarie al progetto
+N.B: le due facce della scheda possono essere usate indistintamente, quindi le saldature possono essere fatte sul lato a piacere perché appunto i fori sono intercomunicanti
 
 
-
-3.
+3. Sono necessarie 6 resistenze 10kOhms (4 bande brown / black / orange / gold, oppure 5 bande brown / black / black / red / gold). Una resistenza verrà usata per il segnale sensore ruota (tripmeter) , le altre 5 resistenze saranno usate per la pulsantiera
 [[/images/resistances-traversantes-025w-10k.jpg|Résistances]]
 
-4.
+4. DS3231 RTC clock (che ha una precisione migliore del DS1307)
 [[/images/ds3231_0.jpg|Horloge DS3231]][[/images/ds3231_1.jpg|Horloge DS3231]]
 
-5.
+5. Una striscia di 5-pin maschio per collegare DS3231 alla scheda protobonnet: se non li avevate basta accorciare una striscia da 20 PIN
 [[/images/adaptateur-gpio-1x20-male.jpg]]
  
-6.
+6. Un riduttore di tensione DC, 12V-5V 3A. Rosso = 12V input, GIALLO = 5V output, NERO = ground.
 
 [[/images/DC-DC_converter.jpg|DC-DC Converter]]
 
-7.
+7. Cavi di vari colori, tipo 24AWG, necessari per i vari collegamenti
 [[/images/fil_24awg.jpg|fil]]
 
-8.
+8. Connettori a tenuta stagna per il comando remoto e per il sensore ruota: ne esistono di tanti tipi, con prezzo variabile, quindi a vostra scelta. Personalmente ho usato JWPF 2 and 4-poli JSTs per il sensore ruota e per il comando remoto Trailtech
 [[/images/JST_JWPF_2p.jpg|JSP 2 pôles]][[/images/JST_JWPF_4p.jpg|JSP 4 pôles]]
 
-
+Altrimenti si possono usare i Superseal, molto robusti ed economici per l'alimentazione ed il comando remoto
 [[/images/superseal_2p.jpg| Superseal 2 pôles]][[/images/superseal_2p_M.jpg| Superseal 2 pôles]]
 [[/images/superseal_3p.jpg| Superseal 3 pôles]][[/images/superseal_3p_m.jpg| Superseal 3 pôles]]
 
-
+Sono anche dispobili dei connettori stagni per le strisce LEd con numero poli da 2 a 5
 [[/images/DC_Led_5pins.jpg|DC Led 5 pins]]
 
 
-9.
+9. Controllo remoto del movimento note Roadbook e per la gestione del tripmeter:
+Movimento UP/DOWN delle note, ho usato un interruttore a leva APEM 637H a 3 posizioni MOMENTARY|OFF|MOMENTARY
 [[/images/APEM_637H.jpg|APEM 637H]]
 
-
+Modifica del Kilometraggio note: correzioni , reset etc: ho usato un comando remoto Trailtech a 3 pulsanti
 [[/images/trailtech_remote.jpg|Trailtech Remote]]
 
-
+Oppure sono disponibili dei comandi a basso costo cinesi, seppure di qualità discreta.
+N.B: in questo genere di comandi remoti non tutti i pulsanti sono MOMENTARY , alcuni pulsanti sono del tipo ON/OFF (che non va bene per il ns. uso). Quindi bisogna sostutuire i pulsanti ON/OFF con il tipo MOMENTARY
 [[/images/five_button_remote.jpg| Télécommande chinoise]]
 
 
