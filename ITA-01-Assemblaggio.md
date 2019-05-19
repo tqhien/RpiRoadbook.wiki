@@ -41,25 +41,31 @@ N.B: le due facce della scheda possono essere usate indistintamente, quindi le s
 [[/images/fil_24awg.jpg|fil]]
 
 8. Connettori a tenuta stagna per il comando remoto e per il sensore ruota: ne esistono di tanti tipi, con prezzo variabile, quindi a vostra scelta. Personalmente ho usato JWPF 2 and 4-poli JSTs per il sensore ruota e per il comando remoto Trailtech
+
 [[/images/JST_JWPF_2p.jpg|JSP 2 pôles]][[/images/JST_JWPF_4p.jpg|JSP 4 pôles]]
 
 Altrimenti si possono usare i Superseal, molto robusti ed economici per l'alimentazione ed il comando remoto
+
 [[/images/superseal_2p.jpg| Superseal 2 pôles]][[/images/superseal_2p_M.jpg| Superseal 2 pôles]]
 [[/images/superseal_3p.jpg| Superseal 3 pôles]][[/images/superseal_3p_m.jpg| Superseal 3 pôles]]
 
 Sono anche dispobili dei connettori stagni per le strisce LEd con numero poli da 2 a 5
+
 [[/images/DC_Led_5pins.jpg|DC Led 5 pins]]
 
 
 9. Controllo remoto del movimento note Roadbook e per la gestione del tripmeter:
 Movimento UP/DOWN delle note, ho usato un interruttore a leva APEM 637H a 3 posizioni MOMENTARY|OFF|MOMENTARY
+
 [[/images/APEM_637H.jpg|APEM 637H]]
 
 Modifica del Kilometraggio note: correzioni , reset etc: ho usato un comando remoto Trailtech a 3 pulsanti
+
 [[/images/trailtech_remote.jpg|Trailtech Remote]]
 
 Oppure sono disponibili dei comandi a basso costo cinesi, seppure di qualità discreta.
 N.B: in questo genere di comandi remoti non tutti i pulsanti sono MOMENTARY , alcuni pulsanti sono del tipo ON/OFF (che non va bene per il ns. uso). Quindi bisogna sostutuire i pulsanti ON/OFF con il tipo MOMENTARY
+
 [[/images/five_button_remote.jpg| Télécommande chinoise]]
 
 
