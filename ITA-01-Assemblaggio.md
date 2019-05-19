@@ -109,8 +109,12 @@ Quindi la resistenza va posizionata tra il cavo sensore ruota e la porta GPIO 17
 [[/images/01-Capteur_roue.png| Montage Capteur de roue]]
 
 Assemblaggio e precauzioni sulle dimensioni del manufatto finale e temperature operative:
-Ho posizionato la resistenza in verticale sulla Protobonnet, in modo che stia al centro del sandwich tra raspberry e protobonnet. Inoltre l'ho posizionata a dx lontana dal microprocessore che scalda, quindi il cavo che arriva SEGUE
+Ho posizionato la resistenza in verticale sulla Protobonnet, in modo che stia al centro del sandwich tra raspberry e protobonnet. Inoltre l'ho posizionata a dx lontana dal microprocessore che scalda, quindi i cavi li ho inseriti all'interno del sandwich, saldandoli dal sopra, guadagnando spazio in altezza del manufatto finale
 [[/images/02-Bouton.png| 1er bouton]]
+
+Anche tutti i cavi provenienti dalle pulsantiere, vanno collegati con la resistenza in modalità PULL UP usando i seguenti PIN GPIO:
+#27-22-23 (SX-OK-DX del Trailtech)
+#24-25 (UP-DOWN del movimento note roadbook)
 
 [[/images/Montage_RTC.jpg| RTC sans protobonnet]]
 
