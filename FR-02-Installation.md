@@ -4,7 +4,7 @@ Une fois le RpiRoadbook monté, il faut préparer la carte SD qui recevra le sys
 
 ## Téléchargement
 
-Au 18/05/2019, la dernière version est la v2.2, disponible uniquement sous forme de mise à jour. Il faut d'abord installer la v2.1 téléchargeable [ici](https://drive.google.com/open?id=1C6rgcENG_fyvvge0lEemdV8kE-bFuddF). Téléchargez ce fichier sur votre ordinateur. Il n'est pas nécessaire de l'extraire. Puis appliquez la mise à jour v2.1 disponible [ici](https://drive.google.com/open?id=1pO9nEpPpXB8Ienszl7PzYkk8M6iFclka) (instructions dans la partie Manuel d'utilisateur.
+Au 18/05/2019, la dernière version est la v2.2, disponible uniquement sous forme de mise à jour. Il faut d'abord installer la v2.1 téléchargeable [ici](https://drive.google.com/open?id=1C6rgcENG_fyvvge0lEemdV8kE-bFuddF). Téléchargez ce fichier sur votre ordinateur. Il n'est pas nécessaire de l'extraire. Puis appliquez la mise à jour v2.2 disponible [ici](https://drive.google.com/open?id=1pO9nEpPpXB8Ienszl7PzYkk8M6iFclka) (instructions dans la partie Manuel d'utilisateur.
 
 ## Copie
 
