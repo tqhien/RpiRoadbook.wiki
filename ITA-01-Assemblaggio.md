@@ -84,11 +84,14 @@ Per il prototipo è stato usato un monitor Adafruit backpack 7inch touchscreen
 
 12.Cavo per collegamento video HDMI: cavo inclinato a 90° HDMI ad una estremità e dritto mini_HDMI sull'altra estremità (C1-A2)
 
-Cavo per ******* il monitor: cavo micro USB + cavo (corto) OTG micro USB
 [[/images/Mini-HDMI.jpg|Cable HDMI]][[/images/Mini-HDMI-Micro-HDMI-4Kx2K-60Hz-C-ble-5-10-15-20-30-50-80-100 (1).jpg|Connecteurs HDMI]]
 
-13.
+13. Cavo per alimentare il monitor New Haven col connettore JACK
+
 [[/images/2-pi-ces-DC-pointe-prise-d-alimentation-connecteur-Jack-5-5x2-1mm-m-le-c.jpg|DC Jack 5.5x2.1]]
+
+Cavo per alimentare  il monitor Adafruit : cavo micro USB + cavo (corto) OTG micro USB
+
 [[/images/micro-usb_coude.jpg|Micro usb coudé]]
 [[/images/microusb-otg.jpg|Micro USB OTG]]
 
@@ -105,6 +108,8 @@ Poi si passa al collegamento del sensore ruota: N.B : qualunque ingresso GPIO de
 Quindi la resistenza va posizionata tra il cavo sensore ruota e la porta GPIO 17
 [[/images/01-Capteur_roue.png| Montage Capteur de roue]]
 
+Assemblaggio e precauzioni sulle dimensioni del manufatto finale e temperature operative:
+Ho posizionato la resistenza in verticale sulla Protobonnet, in modo che stia al centro del sandwich tra raspberry e protobonnet. Inoltre l'ho posizionata a dx lontana dal microprocessore che scalda, quindi il cavo che arriva SEGUE
 [[/images/02-Bouton.png| 1er bouton]]
 
 [[/images/Montage_RTC.jpg| RTC sans protobonnet]]
