@@ -98,4 +98,14 @@ Per rendere operativo l'aggiornamento bisogna infine riavviare
 
 ![Firmware update done](images/FR-firmware-done.jpg)
 
+FACTORY RESET
+Cliccando su reset, si impostano i settggi di fabbrica ovvero:
+* dimensioni ruota 1864mm
+* un magnete sulla ruota
+* modalità schermo orizzontale
+* sequenza pulsantiera remota: L/OK/R & Up/Down
+* lingua Francese
+* Settaggio wifi: rpiroadbook/rpiroadbook
+Roadbook e note vengono mantenute
+Per avviare il reset devi premere il pulsante di conferma
 ##
