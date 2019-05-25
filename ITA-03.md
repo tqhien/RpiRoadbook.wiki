@@ -2,18 +2,21 @@
 
 ##
 
-SSID is "RpiRoadbook" et the password is "rpiroadbook"
+Rpiroadbook contiene al suo interno un host WIFI, il nome del SSID è "RpiRoadbook" e la password è "rpiroadbook"
+Devi collegarti a quel SSID e poi con un browser puntare alla pagina
 
 [http://192.168.200.1](http://192.168.200.1)
 
+Dovrebbe apparire la seguente immagine
+
 ![Accueil](images/IT-index.jpg)
 
-
-1.
-2.
-3.
-4.
-5.
+Si vede quindi
+1. Le varie modalità operative: Rallye, Zoom, Road
+2. Elenco dei roadbook memorizzati
+3. Menu per aggiungere/eliminare i roadbook
+4. Setup dello schermo
+5. Setup principale
 
 ##
 
