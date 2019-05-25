@@ -65,17 +65,26 @@ Le possibili selezioni di widget sono riportate qui sotto:
 Oltre alla scelta del widget, si può anche impostare la modalità GIORNO/NOTTE, fare l'anteprima della schermata per vedere il risultato finale. Puoi impostare in questo modo tutte e 4 le schermate, salvare e riavviare per rendere effettive le modifiche
 ##
 
+IMPOSTAZIONI DATA/ORA
+Nelle impostazioni dell'orologio, si lavora sul menu a tendina dedicato. Attenzione, il sistema funziona "sfasato" di circa 5s dovuti al caricamento dell'orario scelto, quindi se dovesse essere sincronizzato con un timer ufficiale della direzione gare bisogna tenere conto di questo ritardo di 5s.
 ![Date and Time](images/IT-date.jpg)
 
 
 ##
 
+CONFIGURAZIONE WIFI
+Per impostare il nome SSID e la relativa password. Dopo aver impostato i valori, il sistema va riavviato per renderli effettivi.
 
 ![Wifi settings](images/IT-wifi.jpg)
 
 
 ##
 
+AGGIORNAMENTO FIRMWARE
+Il sistema può ricevere degli aggiornamenti. Attenzione se si dovesse usare un file corrotto, l'apparecchio viene bloccato, in questo caso bisogna ripristinare il sistema operativo originario sulla SD e ciò comporta la perdita dei dati memorizzati sulla scheda SD.
+Per aggiornare il firmware bisogna cliccare sul pulsante per scegliere il firmware e lanciare l'aggiornamento. Terminato il caricamento del nuovo firmware bisogna riavviare il dispositivo.
+Si dovrebbe quindi vedere questa schermata
+Durante questa operazione non bisogna assolutamente togliere la alimentazione al sistema, altrimenti si corrompe il sistema operativo che andrà ripristinato
 
 ![Firmware Update](images/IT-firmware-upload.jpg)
 
