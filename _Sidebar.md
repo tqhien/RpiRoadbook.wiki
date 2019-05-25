@@ -14,6 +14,6 @@
 
 # [Italiano](ITA-00-Benvenuto)
 * [Assemblaggio](ITA-01-Assemblaggio)
-* [Installazione software](ITA 02 Installazione software)
+* [Installazione software](ITA-02-Installazione-software)
 * [3](ITA-03)
 * [4](ITA-04)
