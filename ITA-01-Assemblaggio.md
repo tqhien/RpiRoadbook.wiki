@@ -116,25 +116,41 @@ Anche tutti i cavi provenienti dalle pulsantiere, vanno collegati con la resiste
 #27-22-23 (SX-OK-DX del Trailtech)
 #24-25 (UP-DOWN del movimento note roadbook)
 
+Bisogna quindi ripetere questi passaggi per ogni pulsante di INPUT presente 
+Per quanto riguarda RTC_clock, esso va collegato alla Protobonnet, usando i pin 
+1,3,5,7 e 9 (che corrispondono alle seguenti posizioni "i2c": 3,3V / SDA / SCL / Unused / GND)
+Poichè la Protobonnet è posizionata sopra al Raspberry, bisogna effettuare un "riporto" delle posizioni relative.
+Io la posziono capoversa facendola fuoriuscire dal Raspberry, quindi i pin a sinistra si riportano a destra e viceversa.
+Bisogna posizionare il tutto per non intraclare la HDMI e la USB
+Il connettore a 5 pin maschio è saldato al rovescio come si vede dalle figure
 [[/images/Montage_RTC.jpg| RTC sans protobonnet]]
 
 [[/images/03-RTC_upside-down.png|Montage RTC upside-down]]
 
+Guarda nelle foto successive l'assemblaggio finale
+Ora si deve collegare l'alimentazione principale usando il trasformatore 12V-5V DC: bisogna saldare il cavo GIALLO e NERO sul Raspberry (+5V GND)
+A questo punto possiamo saldare la scheda Protobonnet al Raspberry
+In questa immagine abbiamo una rappresentazione di tutti i contatti (si vede una sola linea di massa sul comando remoto cinese, oppure linee di masse separate su useremo il comando Trailtech e il comando a leva per il roadbook)
+Si vedono anche le connessioni per la regolazione della luminosità schermo, che in realtà nel progetto finale non vengono usate in quanto il monitor viene usato al massimo valore di luminosità.
 [[/images/Cablage_protoboard_final.png|Cablage final]]
- 
-## Le résultat
 
+
+ 
+## Il prodotto assemblato
+
+Vista dal basso (porzione centrale del sandwich): si notano le resistenze (prima della connessione di RTC, luminosità e trasformatore)
 
 [[/images/Final_dessous.jpg|Final dessous]]
  
-
+Vista dall'alto (prima della connessione di RTC, luminosità e trasformatore)
 [[/images/Final_dessus.jpg|Final dessus]]
  
-
+Il sandwich, per valutare le dimensioni finali con RTC e l'altezza finale del progetto
 [[/images/Montage_final.jpg| Sandwich]]
- 
+
+In questa foto si nota RTC che fuoriesce dal manufatto, i cavi rosso/blu del controllo luminosità, i cavi e il trasformatore 12V-5V, i cavi del controllo pulsantiera a destra. Ho inoltre aggiunto un interruttore generale ed un fusibile di protezione 
 [[/images/Montage_integre-Zoom.jpg| Montage dans la boite]]
 
- 
+Il prototipo Rpiroadbook, collegato alla schermo ed inserito in un box di plastica per cibo. 
 [[/images/Montage_integre.jpg|Intégration]]
 [[/images/RpiRoadbook_complet_proto.jpg|Prototype complet]]
