@@ -84,14 +84,17 @@ AGGIORNAMENTO FIRMWARE
 Il sistema può ricevere degli aggiornamenti. Attenzione se si dovesse usare un file corrotto, l'apparecchio viene bloccato, in questo caso bisogna ripristinare il sistema operativo originario sulla SD e ciò comporta la perdita dei dati memorizzati sulla scheda SD.
 Per aggiornare il firmware bisogna cliccare sul pulsante per scegliere il firmware e lanciare l'aggiornamento. Terminato il caricamento del nuovo firmware bisogna riavviare il dispositivo.
 Si dovrebbe quindi vedere questa schermata
-Durante questa operazione non bisogna assolutamente togliere la alimentazione al sistema, altrimenti si corrompe il sistema operativo che andrà ripristinato
 
 ![Firmware Update](images/IT-firmware-upload.jpg)
 
+Durante questa operazione non bisogna assolutamente togliere la alimentazione al sistema, altrimenti si corrompe il sistema operativo che andrà ripristinato
+
+Terminato l'aggiornamento si dovrebbe vedere la seguente schermata
 
 
 ![Firmware detected](images/FR-firmware-update.jpg)
 
+Per rendere operativo l'aggiornamento bisogna infine riavviare
 
 ![Firmware update done](images/FR-firmware-done.jpg)
 
