@@ -4,7 +4,13 @@ Une fois le RpiRoadbook monté, il faut préparer la carte SD qui recevra le sys
 
 ## Téléchargement
 
-Au 18/05/2019, la dernière version est la v2.2, disponible uniquement sous forme de mise à jour. Il faut d'abord installer la v2.1 téléchargeable [ici](https://drive.google.com/open?id=1C6rgcENG_fyvvge0lEemdV8kE-bFuddF). Téléchargez ce fichier sur votre ordinateur. Il n'est pas nécessaire de l'extraire. Puis appliquez la mise à jour v2.2 disponible [ici](https://drive.google.com/open?id=1pO9nEpPpXB8Ienszl7PzYkk8M6iFclka) (instructions dans la partie Manuel d'utilisateur.
+La dernière version est estampillée v2.3.
+Elle est disponible :
+ - en image complète, pour RaspberryPi Zero W : [ici](https://drive.google.com/open?id=1kp8RQuI7W54NqEW2WhTRBnHrPQIbnPi4)
+ - en image complète, pour RaspberryPi 3 : [ici](https://drive.google.com/open?id=1BkZGaS1x6catV6KsKTZKNcKvFESiOXnm)
+ - en mise à jour depuis une version au moins égale à 2.1: [ici](https://drive.google.com/open?id=1_0fk7gedCXfNTyqxzy8IOQnhsvBv6kKz). Les mises à jours  sont valables aussi bien pour RaspberryPiZeroW que RaspberryPi3. Consultez le Manuel Utilisateur pour les instructions concernant la mise à jour du RpiRoadbook.
+
+ Téléchargez le fichier zip qui vous convient. Il n'est pas nécessaire de l'extraire.
 
 ## Copie
 
@@ -20,7 +26,7 @@ Sélectionnez l'emplacement de votre carte mémoire par le bouton "select drive"
 
 Puis "Flash" pour commencer la copie !
 
-Au bout de quelques minutes, votre carte SD est prête. Retirez-là de votre ordinateur et insérez-la dans le RaspberryPi Zero du RpiRoadbook.
+Au bout de quelques minutes, votre carte SD est prête. Retirez-là de votre ordinateur et insérez-la dans le RaspberryPi du RpiRoadbook.
 
 ## Démarrage
 

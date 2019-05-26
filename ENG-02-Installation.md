@@ -4,7 +4,14 @@ Once built, the RpiRoadbook needs a SD with the buildroot-custom linux and the m
 
 ## Downloading
 
-As of May 15 2019, the last version is stamped v2.1 You can find it [here](https://drive.google.com/open?id=1C6rgcENG_fyvvge0lEemdV8kE-bFuddF). Download the file. You don't need tu uncompress it.
+V2.3 is the latest version.
+It is available :
+ - as a full disk image for RaspberryPi Zero W : [Rpi0W Full image](https://drive.google.com/open?id=1kp8RQuI7W54NqEW2WhTRBnHrPQIbnPi4)
+ - as a full disk image for RaspberryPi 3 : [Rpi3 Full image](https://drive.google.com/open?id=1BkZGaS1x6catV6KsKTZKNcKvFESiOXnm)
+ - as a firmware update, for version 2.1+ : [Firmware Update](https://drive.google.com/open?id=1_0fk7gedCXfNTyqxzy8IOQnhsvBv6kKz). Updates for RaspberryPiZeroW and RaspberryPi3 are the same. Please read the User Manual for firmware update instructions.
+
+ Download the chosen zip file. You don't need to uncompress it.
+
 
 ## Flashing
 
