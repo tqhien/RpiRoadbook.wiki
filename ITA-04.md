@@ -1,4 +1,9 @@
+AGGIUNTA DI UN ROADBOOK
+Per aggiungere un roadbook, bisogna prima collegarsi via wifi al raspberry e poi andare all'indirizzo IP
+
 [http://192.168.200.1](http://192.168.200.1)
+
+In basso a sinistra si nota la voce "aggiungi un roadbook" cliccare, poi selezionare "scegli un file" poi cliccare su "anteprima" per impostare i parametri di conversione
 
 ![Accueil](images/IT-index.jpg)
 
