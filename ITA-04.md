@@ -4,15 +4,27 @@ Per aggiungere un roadbook, bisogna prima collegarsi via wifi al raspberry e poi
 [http://192.168.200.1](http://192.168.200.1)
 
 In basso a sinistra si nota la voce "aggiungi un roadbook" cliccare, poi selezionare "scegli un file" poi cliccare su "anteprima" per impostare i parametri di conversione
+Si deve visualizzare la seguente schermata:
+Si nota,
+A sinistra i parametri di visualizzazione quali: numero di colonne, righe per colonna e distanza dei margini
+A destra una anteprima del roadbook con varie note
+Sotto l'opzione di scorrimento delle note: alto verso basso o viceversa
+In fondo una anteprima "reale" della prima nota del roadbook, per valutare eventuali modifiche dei parametri di visualizzazione
 
 ![Accueil](images/IT-index.jpg)
 
 
 ![Prévisualisation](images/IT-preview.jpg)
 
+Fai partire la conversione del file pdf fornito dall'organizzatore, dovresti notare la sequenza di conversione…...
 
 ![Conversion](images/IT-conversions.jpg)
 
+Bisogna attendere la conversione totale del file
+
+Modifica delle NOTE
+Selezionare un roadbook dalla pagina principale, ed andare alla modalità NOTE,
+Selezionare con le frecce a scorrimento la nota (numero) che si vuole modificare
 
 ![Annotations](images/IT-notes.jpg)
 
