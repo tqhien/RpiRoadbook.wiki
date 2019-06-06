@@ -23,11 +23,16 @@ Fai partire la conversione del file pdf fornito dall'organizzatore, dovresti not
 Bisogna attendere la conversione totale del file
 
 Modifica delle NOTE
+
 Selezionare un roadbook dalla pagina principale, ed andare alla modalità NOTE,
 Selezionare con le frecce a scorrimento la nota (numero) che si vuole modificare
 
 ![Annotations](images/IT-notes.jpg)
 
+Strumenti per la modifica della nota:
+A partire da sinistra: "freccia di selezione" / penna / rettangolo colorato / casella testo
+Più sotto ci sno la scelta del colore, dimensione dei pixel ed altre impostazioni.
+Il testo è editabile 
 
 ![Ecran de sélection](images/IT-RB-00.jpg)
 
